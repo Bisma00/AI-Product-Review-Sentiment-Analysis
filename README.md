@@ -327,7 +327,7 @@ Project Folder
 
 Shows successful loading of the Amazon Polarity dataset using HuggingFace datasets library.
 
-![Dataset Loading](screenshots/dataset_loading_output.png)
+![Dataset Loading](dataset_loading_output.png)
 
 ---
 
@@ -337,7 +337,7 @@ Shows successful loading of the Amazon Polarity dataset using HuggingFace datase
 
 Displays sample customer reviews and sentiment labels from the dataset.
 
-![Dataset Preview](screenshots/dataset_sample_preview.png)
+![Dataset Preview](dataset_sample_preview.png)
 
 ---
 
@@ -347,7 +347,7 @@ Displays sample customer reviews and sentiment labels from the dataset.
 
 Visualization showing the distribution of Positive and Negative customer reviews.
 
-![Sentiment Distribution](screenshots/sentimet_distribution_count_plot.png)
+![Sentiment Distribution](sentimet_distribution_count_plot.png)
 
 ---
 
@@ -355,7 +355,7 @@ Visualization showing the distribution of Positive and Negative customer reviews
 
 Pie chart representation of sentiment percentages in the dataset.
 
-![Sentiment Pie Chart](screenshots/sentiment_pie_chart.png)
+![Sentiment Pie Chart](sentiment_pie_chart.png)
 
 ---
 
@@ -363,7 +363,7 @@ Pie chart representation of sentiment percentages in the dataset.
 
 Histogram visualization showing review length distribution across customer reviews.
 
-![Review Length Distribution](screenshots/review_length_distribution_graph.png)
+![Review Length Distribution](review_length_distribution_graph.png)
 
 ---
 
@@ -373,7 +373,7 @@ Histogram visualization showing review length distribution across customer revie
 
 Shows sentiment predictions generated using the HuggingFace DistilBERT transformer model.
 
-![Transformer Prediction Output](screenshots/transformer_prediction_output.png)
+![Transformer Prediction Output](transformer_prediction_output.png)
 
 ---
 
@@ -381,7 +381,7 @@ Shows sentiment predictions generated using the HuggingFace DistilBERT transform
 
 Demonstrates custom neutral sentiment classification using confidence thresholds.
 
-![Neutral Sentiment Output](screenshots/neutral_sentiment_output.png)
+![Neutral Sentiment Output](neutral_sentiment_output.png)
 
 ---
 
@@ -391,7 +391,7 @@ Demonstrates custom neutral sentiment classification using confidence thresholds
 
 Displays final evaluation metrics of the sentiment analysis model.
 
-![Accuracy and F1 Score](screenshots/accuracy_f1score_results.png)
+![Accuracy and F1 Score](accuracy_f1score_results.png)
 
 ---
 
@@ -399,7 +399,7 @@ Displays final evaluation metrics of the sentiment analysis model.
 
 Bar chart visualization comparing Accuracy and F1-score performance.
 
-![Evaluation Graph](screenshots/evaluation_graph.png)
+![Evaluation Graph](evaluation_graph.png)
 
 ---
 
@@ -409,7 +409,7 @@ Bar chart visualization comparing Accuracy and F1-score performance.
 
 Shows successful export of prediction results into CSV format.
 
-![CSV Export](screenshots/csv_export_success.png)
+![CSV Export](csv_export_success.png)
 
 ---
 
@@ -419,7 +419,7 @@ Shows successful export of prediction results into CSV format.
 
 Displays transformer training process and training progress during model fine-tuning.
 
-![Fine-Tuning Training](screenshots/fine_tuning_training_output.png)
+![Fine-Tuning Training](fine_tuning_training_output.png)
 
 ---
 
@@ -427,7 +427,7 @@ Displays transformer training process and training progress during model fine-tu
 
 Shows evaluation results after transformer fine-tuning.
 
-![Fine-Tuning Evaluation](screenshots/fine_tuning_evaluation_output.png)
+![Fine-Tuning Evaluation](fine_tuning_evaluation_output.png)
 
 ---
 
@@ -437,7 +437,7 @@ Shows evaluation results after transformer fine-tuning.
 
 Interactive Gradio-based interface for live sentiment prediction.
 
-![Real-Time API Interface](screenshots/real_time_api_interface.png)
+![Real-Time API Interface](real_time_api_interface.png)
 
 ---
 
@@ -445,7 +445,7 @@ Interactive Gradio-based interface for live sentiment prediction.
 
 Example showing sentiment prediction output from the real-time API.
 
-![API Prediction Example](screenshots/api_prediction_example.png)
+![API Prediction Example](api_prediction_example.png)
 
 ---
 
@@ -455,7 +455,7 @@ Example showing sentiment prediction output from the real-time API.
 
 Shows sentiment analysis for specific review aspects such as delivery, quality, and price.
 
-![Aspect-Based Sentiment Analysis](screenshots/aspect_based_sentiment_analysis_output.png)
+![Aspect-Based Sentiment Analysis](aspect_based_sentiment_analysis_output.png)
 
 ---
 
